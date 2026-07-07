@@ -1,0 +1,8 @@
+{
+  "name": "field-audit",
+  "version": "1.0.0",
+  "description": "AI-native field audit and inspection platform. Generates smart checklists from regulations, standards, or a plain-language description; runs guided field inspections with evidence and scoring; analyzes non-conformities (including photo evidence) and severity; auto-drafts 5W2H action plans with owners, deadlines, and escalation; detects recurrence across units; and writes the executive BI narrative from accumulated inspections. A Checklist Fácil-class tool where Claude does the building, the analysis, and the reporting.",
+  "author": {
+    "name": "Anthropic"
+  }
+}
